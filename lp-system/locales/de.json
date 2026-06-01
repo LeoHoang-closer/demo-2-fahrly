@@ -1,0 +1,140 @@
+{
+  "example-lp": {
+    "headerLinks": {
+      "brand": "Fahrly",
+      "links": [
+        { "label": "Preise", "href": "https://fahrly-landing-page-l94f.vercel.app/en#pricing" },
+        { "label": "So funktioniert's", "href": "https://fahrly-landing-page-l94f.vercel.app/en#how-it-works" },
+        { "label": "FAQ", "href": "https://fahrly-landing-page-l94f.vercel.app/en#faq" }
+      ],
+      "endLabel": "ENDE"
+    },
+    "hero": {
+      "eyebrow": "Loslegen",
+      "title": "Das Befehlszentrum für Ihre gesamte Ride‑Hailing‑Flotte",
+      "subtitle": "Maximieren Sie die Fahrzeugauslastung, optimieren Sie Fahrerabrechnungen und reduzieren Sie Betriebskosten. Fahrly gibt modernen Flottenbetreibern Echtzeit‑Transparenz und automatisierte Werkzeuge, um den Gewinn pro Kilometer zu steigern.",
+      "primaryCtaLabel": "Loslegen",
+      "secondaryCtaLabel": "Demo buchen"
+    },
+    "valueProps": {
+      "heading": "Warum das Management einer Flotte sich gerade wie ein verlorener Kampf anfühlt",
+      "subtitle": "Traditionelle Flotten‑Tools sind nicht für die schnelle, On‑Demand‑Natur moderner Ride‑Hailing‑Netzwerke gebaut.",
+      "items": [
+        {
+          "title": "Wo sind meine Fahrer und warum sinkt der Umsatz?",
+          "body": "Sie wechseln ständig zwischen mehreren Fahrer‑Apps und Tabellen, nur um Basiskennzahlen zu verfolgen. Ohne konsolidiertes Echtzeit‑Tracking stehen Fahrzeuge ungenutzt – das kostet jede Minute Geld."
+        },
+        {
+          "title": "Der manuelle Abrechnungs‑Albtraum",
+          "body": "Komplexe Kommissionssplit‑Berechnungen, Treibstoffabzüge und Leistungsboni manuell zu kalkulieren raubt Führungs‑Teams jede Woche Stunden – ein einziger Eingabefehler zerstört das Vertrauen der Fahrer."
+        },
+        {
+          "title": "Reaktiv und teuer in der Wartung",
+          "body": "Wenn Fahrer Fahrzeugprobleme selbst melden müssen, erfahren Sie erst von Ausfällen, wenn das Fahrzeug bereits ausgefallen ist. Unerwartete Reparaturen drücken Ihre Wochen‑Auslastungsziele."
+        }
+      ]
+    },
+    "features": {
+      "heading": "Drei Schritte zu voller Flottenkontrolle",
+      "subtitle": "Drei Schritte vom Problem zur Lösung.",
+      "items": [
+        {
+          "title": "An Ihre Plattformen anschließen",
+          "body": "Verbinden Sie Fahrly nahtlos mit Uber, Lyft, Bolt oder Ihrer eigenen Ride‑Hailing‑Software via nativer APIs. Importieren Sie Fahrzeug‑ und Fahrerdaten in unter zehn Minuten."
+        },
+        {
+          "title": "Dispatch und Fahrerprozesse automatisieren",
+          "body": "Lassen Sie Fahrly Fahrzeugpositionen in Echtzeit verfolgen, Schichtübergaben automatisieren und lokale Leistungsboni sofort berechnen – ganz ohne manuelles Eingreifen."
+        },
+        {
+          "title": "Sehen Sie, wie Ihre Margen wachsen",
+          "body": "Minimieren Sie Ausfallzeiten mit prädiktiven Wartungswarnungen, behalten Sie Top‑Fahrer mit schnellen, präzisen Auszahlungen und treffen Sie skalierbare Entscheidungen auf Datenbasis."
+        }
+      ]
+    },
+    "pricing": {
+      "heading": "Einfache Preise, skalierbar mit Ihrer Flotte",
+      "subtitle": "Keine Überraschungen. Wählen Sie, was passt. Monatlich • jährlich • 20% sparen",
+      "plans": [
+        {
+          "name": "Core",
+          "tier": "Team • monatliche Abrechnung",
+          "price": "€50 / Monat",
+          "note": "Sehen, was reinkommt",
+          "features": ["Tourenplanung","Fahrerleistungs‑Analytics","E‑Mail‑Support innerhalb 24 Stunden"],
+          "perUser": "1 Nutzer €30 / Monat",
+          "ctaLabel": "Core starten"
+        },
+        {
+          "name": "Operations",
+          "tier": "Team • monatliche Abrechnung",
+          "price": "€100 / Monat",
+          "note": "Sehen, was reinkommt und was rausgeht",
+          "features": ["Alles in Core","Zeiterfassung","Payroll‑Rechner","E‑Signatur"],
+          "ctaLabel": "Operations starten"
+        },
+        {
+          "name": "Enterprise",
+          "tier": "Telefonische Anfrage erforderlich",
+          "price": "Preis auf Anfrage",
+          "note": "Sehen, wo Geld verloren geht",
+          "features": ["Alles in Operations","Flottenmanagement","Compliance","Fahrerlaubnis‑Checks"],
+          "ctaLabel": "Anruf vereinbaren"
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Häufige Fragen",
+      "subtitle": "Alles, was Sie wissen müssen, bevor Sie sich entscheiden.",
+      "items": [
+        {
+          "question": "Ersetzt Fahrly die Apps unserer Ride‑Hailing‑Anbieter?",
+          "answer": "Nein. Fahrly arbeitet neben diesen Apps. Wir integrieren mit Plattformen wie Uber, Lyft und Grab, um Ihre Betriebsdaten, Tracking‑Informationen und Einnahmen in einem konsolidierten Business‑Hub zusammenzuführen."
+        },
+        {
+          "question": "Wie funktioniert die automatisierte Auszahlung genau?",
+          "answer": "Sie legen Parameter fest – Basismieten, Treibstoffanteile oder Provisionssätze. Fahrly verarbeitet die eingehenden Fahrdaten, führt pro Fahrer die Berechnungen durch und erzeugt zahlungsfertige Transaktionsabrechnungen ohne manuelle Rechnerei."
+        },
+        {
+          "question": "Gibt es eine langfristige Vertragsbindung?",
+          "answer": "Überhaupt nicht. Unsere Starter‑ und Pro‑Pläne laufen monatlich und lassen sich jederzeit kündigen oder anpassen, wenn sich Ihre Fahrzeugzahl ändert."
+        }
+      ]
+    },
+    "mockDashboard": {
+      "user": "Ibrahim H.",
+      "sidebar": ["Dashboard","FahrlyGO","Flotte","Personal","Compliance","Finanzen","Integration","Support"],
+      "pageTitle": "Dashboard",
+      "metrics": [
+        { "label": "GESAMT‑EINNAHMEN", "value": "1.633,63 €", "trend": "+0,0 %" },
+        { "label": "GESAMT‑FAHRTEN", "value": "104", "trend": "+0,0 %" },
+        { "label": "AKTIVE FAHRER", "value": "17/24", "trend": "Aktiv" },
+        { "label": "AUSLASTUNG", "value": "71 %", "trend": "" }
+      ],
+      "table": {
+        "title": "Live‑Flottenübersicht",
+        "columns": ["ID","Fahrer","Status","Dauer","Notizen"],
+        "rows": [
+          ["IH","Ibrahim H.","On trip","00:45","—"],
+          ["HB","Houssem Ben Ali","Online","00:12","—"],
+          ["MY","Müzeyen Yildiz","En route","00:25","—"],
+          ["AA","Abdul Adem B.","On trip","00:33","—"]
+        ]
+      }
+    },
+    "finalCta": {
+      "heading": "Bereit, die Kontrolle über Ihre Flotte zu übernehmen?",
+      "subtitle": "Schließen Sie sich den Betreibern an, die ihren Umsatz pro Kilometer bereits steigern.",
+      "ctaLabel": "Loslegen"
+    }
+    ,
+    "footer": {
+      "copyright": "© 2024 Company Name. Alle Rechte vorbehalten.",
+      "links": [
+        { "label": "Datenschutz", "href": "https://fahrly-landing-page-l94f.vercel.app/en#" },
+        { "label": "AGB", "href": "https://fahrly-landing-page-l94f.vercel.app/en#" },
+        { "label": "Kontakt", "href": "https://fahrly-landing-page-l94f.vercel.app/en#" }
+      ]
+    }
+  }
+}
